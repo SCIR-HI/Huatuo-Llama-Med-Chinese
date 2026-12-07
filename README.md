@@ -360,3 +360,7 @@ keywords = {Large Language Model, Medical Question Answering, Trustworthy Respon
 }
 ```
 
+## Related MCP data tools
+
+- [ClinicalTrials.gov Biotech Studies MCP](https://mcpstamp.com/free-servers/clinicaltrials-gov-biotech-studies-mcp/) ([source](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp)) - Free zero-key MCP server for searching live ClinicalTrials.gov study records, conditions, and protocols.
+
